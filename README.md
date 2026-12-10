@@ -1,8 +1,8 @@
-# MicroMagic Labs
+# MicroMagic Labs — Free SCOM community management packs
 
 > **Smarter monitoring. Less noise. More control.**
 
-Independent community projects for System Center Operations Manager (SCOM). The aim is simple: useful monitoring, less noise and more control over what matters.
+Free, open-source community management packs for Microsoft System Center Operations Manager (SCOM). Monitor Windows Update health, Hyper-V virtual machine CPU performance and Remote Desktop Services (RDS) availability and events. Download sealed community previews with administration guides and SHA-256 checksums. The aim is simple: useful monitoring, less noise and more control over what matters.
 
 ## Our projects
 
