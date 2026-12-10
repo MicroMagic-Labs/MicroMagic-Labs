@@ -6,15 +6,15 @@ Independent community projects for System Center Operations Manager (SCOM). The 
 
 ## Our projects
 
-| Project | What it does | Status |
+| Project | What it does | Community preview |
 | --- | --- | --- |
-| [RDS Events](https://github.com/MicroMagic-Labs/SCOM.RDS.Events) | Granular event rules and monitors | In development |
-| [Hyper-V VM CPU](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU) | VM-level and host-level CPU metrics | In development |
-| [Windows Update Health](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health) | Update age, reboot, scan and installation health | In development |
-| [RDS Synthetic](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic) | Watcher-based RDP and HTTPS monitoring | In development |
+| [RDS Events](https://github.com/MicroMagic-Labs/SCOM.RDS.Events) | Opt-in event rules and monitors for RDS roles | [1.0.0.0 downloads](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) |
+| [Hyper-V VM CPU](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU) | VM-level and host-level CPU metrics | [2.1.0.2 downloads](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU/releases) |
+| [Windows Update Health](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health) | Update age, reboot, scan and installation health | [2.1.0.4 downloads](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health/releases) |
+| [RDS Synthetic](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic) | Watcher-based RDP and HTTPS probes | [1.2.0.0 downloads](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic/releases) |
 
-No public releases yet. Compatibility information and download links will be added after validation.
+Start with the administration guide for each pack. Obtain prerequisites from their original publishers, verify the ZIP against its SHA-256 sidecar and test the pack in a development management group before rolling it out.
 
-Suggestions and feedback are welcome as the projects become available. Please sanitise any diagnostics before sharing.
+Use the relevant project's issue tracker for feedback. Include your MP and SCOM versions, expected behaviour and observed behaviour. Remove identifying details and secrets from diagnostics before sharing.
 
-MicroMagic is independent community software, not an official Microsoft product. 
+MicroMagic develops these community management packs independently of Microsoft. MicroMagic-authored software and documentation are available under the MIT licence.
