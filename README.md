@@ -2,16 +2,16 @@
 
 > **Smarter monitoring. Less noise. More control.**
 
-Free, open-source community management packs for Microsoft System Center Operations Manager (SCOM). Monitor Windows Update health, Hyper-V virtual machine CPU performance and Remote Desktop Services (RDS) availability and events. Download sealed community previews with administration guides and SHA-256 checksums. The aim is simple: useful monitoring, less noise and more control over what matters.
+Free, open-source community management packs for Microsoft System Center Operations Manager (SCOM). Monitor Windows Update health, Hyper-V virtual machine CPU performance and Remote Desktop Services (RDS) availability and events. Download sealed management packs with administration guides and SHA-256 checksums. The aim is simple: useful monitoring, less noise and more control over what matters.
 
 ## Our projects
 
-| Project | What it does | Community preview |
+| Project | What it does | Downloads |
 | --- | --- | --- |
-| [RDS Events](https://github.com/MicroMagic-Labs/SCOM.RDS.Events) | Opt-in event rules and monitors for RDS roles | [1.0.0.0 downloads](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) |
-| [Hyper-V VM CPU](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU) | VM-level and host-level CPU metrics | [2.1.0.2 downloads](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU/releases) |
-| [Windows Update Health](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health) | Update age, reboot, scan and installation health | [2.1.0.4 downloads](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health/releases) |
-| [RDS Synthetic](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic) | Watcher-based RDP and HTTPS probes | [1.2.0.0 downloads](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic/releases) |
+| [RDS Events](https://github.com/MicroMagic-Labs/SCOM.RDS.Events) | Opt-in event rules and monitors for RDS roles | [1.0.0.0 downloads](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases/latest) |
+| [Hyper-V VM CPU](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU) | VM-level and host-level CPU metrics | [2.1.0.2 downloads](https://github.com/MicroMagic-Labs/SCOM.HyperV.VMCPU/releases/latest) |
+| [Windows Update Health](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health) | Update age, reboot, scan and installation health | [2.1.0.6 downloads](https://github.com/MicroMagic-Labs/SCOM.WindowsUpdate.Health/releases/latest) |
+| [RDS Synthetic](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic) | Watcher-based RDP and HTTPS probes | [1.2.0.0 downloads](https://github.com/MicroMagic-Labs/SCOM.RDS.Synthetic/releases/latest) |
 
 Start with the administration guide for each pack. Obtain prerequisites from their original publishers, verify the ZIP against its SHA-256 sidecar and test the pack in a development management group before rolling it out.
 
