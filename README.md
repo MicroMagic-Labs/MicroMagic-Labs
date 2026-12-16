@@ -19,4 +19,6 @@ Start with the administration guide for each pack. Obtain prerequisites from the
 
 Use the relevant project's issue tracker for feedback. Include your MP and SCOM versions, expected behaviour and observed behaviour. Remove identifying details and secrets from diagnostics before sharing.
 
+☕ If these free management packs have helped you, you can [buy me a coffee](https://buymeacoffee.com/micromagic) to support continued development.
+
 MicroMagic develops these community management packs independently of Microsoft. MicroMagic-authored software and documentation are available under the MIT licence.
