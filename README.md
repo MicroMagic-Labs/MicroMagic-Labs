@@ -4,6 +4,8 @@
 
 Free, independently developed SCOM community management packs. Monitor Windows Update health, Hyper-V virtual machine CPU performance and Remote Desktop Services (RDS) availability and events. Download sealed management packs with administration guides and SHA-256 checksums. The aim is simple: useful monitoring, less noise and more control over what matters.
 
+[Visit MicroMagic Labs](https://micromagic-labs.github.io/) · [Download management packs](https://micromagic-labs.github.io/#downloads)
+
 ## Our projects
 
 | Project | What it does | Downloads |
